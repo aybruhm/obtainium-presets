@@ -17,13 +17,6 @@
       "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Release\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"Universal\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Brave\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Brave is an open-source web browser for Windows, macOS, Linux, Android and iOS.\",\"appAuthor\":\"Brave Software Inc.\"}"
     },
     {
-      "id": "hk.com.hsbc.hsbchkmobilebanking",
-      "url": "https://www.hsbc.com.hk/ways-to-bank/mobile-apps/banking/#how-to-install/",
-      "author": "www.hsbc.com.hk",
-      "name": "HSBC HK",
-      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"apk/([^/]*)\",\"matchGroupToUse\":\"$1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"HSBC HK\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"With the HSBC HK Mobile Banking app (HSBC HK App), you can manage your everyday banking needs anytime, anywhere. Discover a wide range of features and services on the app, and experience an ease of use like never before.\",\"supportFixedAPKURL\":false,\"appAuthor\":\"www.hsbc.com.hk\"}"
-    },
-    {
       "id": "net.mullvad.mullvadvpn",
       "url": "https://mullvad.net/en/download/vpn/android",
       "author": "Mullvad",

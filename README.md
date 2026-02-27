@@ -18,7 +18,6 @@ Obtainium is an open-source Android app that fetches app updates directly from d
 |----------|-------------|
 | Aurora Store | Unofficial FOSS client for Google Play |
 | Brave | Open-source web browser |
-| HSBC HK | HSBC Hong Kong mobile banking app |
 | Mullvad VPN | Secure and private VPN service |
 | Notesnook | Free and open-source encrypted note-taking app |
 | Obtainium | Get Android app updates directly from the source |
