@@ -1,0 +1,151 @@
+{
+  "apps": [
+    {
+      "id": "com.aurora.store",
+      "url": "https://auroraoss.com/api/files",
+      "author": "auroraoss.com",
+      "name": "Aurora Store",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"/downloads/AuroraStore/Release/AuroraStore-\\\\d\\\\.\\\\d\\\\.\\\\d\\\\.apk\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\\\\d\\\\.\\\\d\\\\.\\\\d\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Aurora Store\",\"appAuthor\":\"auroraoss.com\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Aurora Store is an unofficial FOSS client for Google Play with bare minimum features. Aurora Store allows users to download, update, and search for apps like the Play Store. It works perfectly fine with or without Google Play Services or microG.\",\"refreshBeforeDownload\":false}",
+      "overrideSource": null
+    },
+    {
+      "id": "com.brave.browser",
+      "url": "https://github.com/brave/brave-browser",
+      "author": "Brave Software Inc.",
+      "name": "Brave",
+      "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Release\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"Universal\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Brave\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Brave is an open-source web browser for Windows, macOS, Linux, Android and iOS.\",\"appAuthor\":\"Brave Software Inc.\"}"
+    },
+    {
+      "id": "hk.com.hsbc.hsbchkmobilebanking",
+      "url": "https://www.hsbc.com.hk/ways-to-bank/mobile-apps/banking/#how-to-install/",
+      "author": "www.hsbc.com.hk",
+      "name": "HSBC HK",
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"apk/([^/]*)\",\"matchGroupToUse\":\"$1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"HSBC HK\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"With the HSBC HK Mobile Banking app (HSBC HK App), you can manage your everyday banking needs anytime, anywhere. Discover a wide range of features and services on the app, and experience an ease of use like never before.\",\"supportFixedAPKURL\":false,\"appAuthor\":\"www.hsbc.com.hk\"}"
+    },
+    {
+      "id": "net.mullvad.mullvadvpn",
+      "url": "https://mullvad.net/en/download/vpn/android",
+      "author": "Mullvad",
+      "name": "Mullvad VPN",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"trackOnly\":false,\"customLinkFilterRegex\":\"latest$\",\"versionDetection\":\"standardVersionDetection\",\"apkFilterRegEx\":\"\",\"autoApkFilterByArch\":true,\"appName\":\"Mullvad VPN\",\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"A VPN (Virtual Private Network) app that provides secure and private internet access by encrypting internet traffic and masking the user's IP address.\",\"appAuthor\":\"Mullvad\"}"
+    },
+    {
+      "id": "net.osmand",
+      "url": "https://download.osmand.net/releases/",
+      "author": "osmandapp",
+      "name": "OsmAnd",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"customLinkFilterRegex\":\"net.osmand-\",\"versionExtractionRegEx\":\"[0-9]+\\\\.[0-9]+\\\\.[0-9]+\",\"about\":\"OsmAnd is an offline maps and navigation app supported by OpenStreetMap data.\",\"appName\":\"OsmAnd\",\"appAuthor\":\"osmandapp\"}"
+    },
+    {
+      "id": "me.proton.android.drive",
+      "url": "https://protonapps.com/protondrive-android",
+      "author": "Proton AG",
+      "name": "Proton Drive",
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Secure cloud storage for your Android devices.\",\"appName\":\"Proton Drive\",\"appAuthor\":\"Proton AG\"}"
+    },
+    {
+      "id": "proton.android.pass",
+      "url": "https://protonapps.com/protonpass-android",
+      "author": "Proton AG",
+      "name": "Proton Pass",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Proton Pass is an end-to-end encrypted password manager that protects your online identity.\",\"appName\":\"Proton Pass\",\"appAuthor\":\"Proton AG\"}",
+      "overrideSource": "HTML"
+    },
+    {
+      "id": "ch.protonmail.android",
+      "url": "https://protonapps.com/protonmail-android",
+      "author": "Proton AG",
+      "name": "Proton Mail",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Proton Mail is an end-to-end encrypted email service.\",\"appName\":\"Proton Mail\",\"appAuthor\":\"Proton AG\"}",
+      "overrideSource": "HTML"
+    },
+    {
+      "id": "proton.android.authenticator",
+      "url": "https://protonapps.com/protonauthenticator-android",
+      "author": "Proton AG",
+      "name": "Proton Authenticator",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Authenticator app for Android to get 2FA codes and backups on your Android device.\",\"appName\":\"Proton Authenticator\",\"appAuthor\":\"Proton AG\"}",
+      "overrideSource": "HTML"
+    },
+    {
+      "id": "me.proton.android.calendar",
+      "url": "https://protonapps.com/protoncalendar-android",
+      "author": "Proton AG",
+      "name": "Proton Calendar",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Secure, encrypted calendar for your Android devices.\",\"appName\":\"Proton Calendar\",\"appAuthor\":\"Proton AG\"}"
+    },
+    {
+      "id": "com.streetwriters.notesnook",
+      "url": "https://github.com/streetwriters/notesnook",
+      "author": "Streetwriters (Private) Limited",
+      "name": "Notesnook",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Notesnook is a free and open-source private note-taking app that allows users to create, edit, and organize notes on their Android device. Encryption at rest by default.\",\"appName\":\"Notesnook\",\"appAuthor\":\"Streetwriters (Private) Limited\"}"
+    },
+    {
+      "id": "com.reddit.frontpage",
+      "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+      "author": "FiorenMas",
+      "name": "Reddit",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":false,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":true,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"reddit-revanced.\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Reddit\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"revanced and revanced-like versions of Reddit\",\"appAuthor\":\"FiorenMas\"}",
+      "overrideSource": null
+    },
+    {
+      "id": "moe.shizuku.privileged.api",
+      "url": "https://github.com/rikkaapps/shizuku",
+      "author": "rikkaapps",
+      "name": "Shizuku",
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Shizuku\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Using system APIs directly with adb/root privileges from normal apps.\",\"appAuthor\":\"rikkaapps\"}"
+    },
+    {
+      "id": "org.thoughtcrime.securesms",
+      "url": "https://updates.signal.org/android/latest.json",
+      "author": "updates.signal.org",
+      "name": "Signal",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\\\"versionName\\\"\\\\s*:\\\\s*\\\"([^\\\"]*)\\\"\",\"matchGroupToUse\":\"$1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Signal\",\"appAuthor\":\"Signal Technology Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Signal is an open-source end-to-end encrypted messaging app.\",\"refreshBeforeDownload\":false}",
+      "overrideSource": null
+    },
+    {
+      "id": "com.valvesoftware.android.steam.community",
+      "url": "https://store.steampowered.com/mobile",
+      "author": "store.steampowered.com",
+      "name": "Steam",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"https://media.steampowered.com/apps/steam-android/\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\\\\d+\\\\.\\\\d+\\\\.\\\\d+\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Steam\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Buy games, protect your Steam account, and get the latest news from your games and the community.\",\"appAuthor\":\"store.steampowered.com\"}",
+      "overrideSource": null
+    },
+    {
+      "id": "com.whatsapp",
+      "url": "https://whatsapp.com/android",
+      "author": "Meta",
+      "name": "WhatsApp",
+      "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":true,\"about\":\"WhatsApp from Meta is a popular and secure messaging and video calling app for mobile and desktop.\",\"appName\":\"WhatsApp\",\"appAuthor\":\"Meta\"}"
+    },
+    {
+      "id": "ru.zdevs.zarchiver",
+      "url": "https://www.zdevs.ru/en/za/apk.html",
+      "author": "ZDevs",
+      "name": "ZArchiver",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"customLinkFilterRegex\":\"https://www\\\\.zdevs\\\\.ru/files/za/ZArchiver_\\\\d_\\\\d_\\\\d\\\\d_arm64-v8a_release\\\\.apk\",\"versionDetection\":true,\"autoApkFilterByArch\":true,\"refreshBeforeDownload\":false}",
+      "overrideSource": null
+    },
+    {
+      "id": "dev.imranr.obtainium",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "author": "ImranR98",
+      "name": "Obtainium",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"fdroid\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"Obtainium\",\"appAuthor\":\"ImranR98\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Get Android app updates directly from the source.\",\"refreshBeforeDownload\":false}"
+    }
+  ]
+}
